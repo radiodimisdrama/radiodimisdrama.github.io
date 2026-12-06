@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radimonia.codeberg.page/sitemap.xml

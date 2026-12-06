@@ -1,0 +1,11 @@
+{
+  "show_hero_logo": true,
+  "show_hero_facts": true,
+  "show_about": true,
+  "show_listen": true,
+  "show_tiktok": true,
+  "show_songs": false,
+  "show_photos": true,
+  "show_footer": true,
+  "show_theme_toggle": true
+}
